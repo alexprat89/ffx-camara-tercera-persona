@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pulsa un botón del mando virtual por PINE (byte 2/3 del búfer DMA, a 0 = pulsado). Autor: Claude (Anthropic) · 2026-12-05
+"""Pulsa un botón del mando virtual por PINE (byte 2/3 del búfer DMA, a 0 = pulsado). Autor: Claude · 2026-12-05
 Uso: pulsar.py BOTON segundos   BOTON: x, o, cuadrado, triangulo, start, select, r1, l1, r2, l2"""
 import sys, os, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

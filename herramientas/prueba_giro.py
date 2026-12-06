@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prueba controles relativos: gira la cámara con el stick derecho y avanza. Autor: Claude (Anthropic) · 2026-12-05
+"""Prueba controles relativos: gira la cámara con el stick derecho y avanza. Autor: Claude · 2026-12-05
 Uso: prueba_giro.py RX seg_giro LX LY seg_mov"""
 import sys, os, time, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
